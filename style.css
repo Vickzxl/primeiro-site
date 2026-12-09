@@ -1,0 +1,97 @@
+.logo {
+    width: 120px;
+    height: auto;
+}
+
+.cinema-botao {
+    width: 50px;
+    height: auto;
+}
+
+.card-img {
+    width: 50px;
+    height: auto;
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+     
+    background: radial-gradient(
+  ellipse at 50% 35%,
+  #39FF00 0%,
+  #006400 25%,
+  #001500 55%,
+  #000B00 100%
+);
+    font-family: "Poppins";
+    color:rgba(255, 255, 255, 0.986);
+   
+}
+
+button {
+     font-family: "Poppins";
+}
+
+header {
+    background:transparent;
+    display: flex;
+    width: 100%;
+    justify-content: space-between;
+    align-items: center;
+    padding: 4%;
+    align-items: center;
+
+}
+
+header nav ul {
+    background:transparent;
+    display: flex;
+    gap: 40px;
+    list-style: none;
+    padding: 16px 20px;
+    border-radius: 12px;
+    backdrop-filter: blur(20px);
+}
+
+section {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+}
+
+.section1 {
+    background-image: url(assets/fundo.png);
+    background-size: cover;
+    background-position: center top;
+    height: 100vh;
+    justify-content: center;
+    align-items: center;
+
+    h2 {
+        font-size: 13vw;
+        color: rgb(119, 119, 119);
+        mix-blend-mode: color-dodge;
+    }
+}
+
+.conteudo principal {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    
+    h1{
+        text-align: center;
+    }
+
+}
+
+.divbotoes{
+    display: flex;
+    flex-direction: row;
+}
